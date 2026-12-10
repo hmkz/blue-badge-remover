@@ -5,6 +5,9 @@
 X (旧Twitter) 上のブルーバッジ（X Premium課金バッジ）ユーザーを、**タイムライン・リプライ欄・検索結果・引用ポスト・おすすめユーザー・通知欄から隙間なく完全に非表示にする**ブラウザ拡張機能（Manifest V3）です。
 
 📖 **詳しい使い方・FAQはこちら：[ユーザーマニュアル (docs/MANUAL.md)](docs/MANUAL.md)**
+🔒 [プライバシーポリシー](docs/PRIVACY.md) ・ 📦 [ストア申請ガイド](docs/STORE_SUBMISSION.md) ・ 📄 [MIT License](LICENSE)
+
+> 本拡張機能は個人による非公式ツールであり、X Corp. とは一切関係ありません。
 
 ---
 

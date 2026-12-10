@@ -3,10 +3,10 @@
   "name": "Blue Badge Remover for X",
   "short_name": "BlueBadgeRemover",
   "version": "1.0.0",
-  "description": "X (旧Twitter) のブルーバッジ（課金バッジ）ユーザーをタイムライン・リプライ・検索・引用から根こそぎ完全非表示にします。金バッジ切替・ホワイトリスト対応。",
+  "description": "X (旧Twitter) の青バッジ（課金認証）ユーザーをタイムライン・リプライ・検索・引用から隙間なく非表示にします。金バッジ切替・ホワイトリスト対応。",
+  "homepage_url": "https://github.com/hmkz/blue-badge-remover",
   "permissions": [
     "storage",
-    "activeTab",
     "contextMenus"
   ],
   "host_permissions": [
@@ -62,8 +62,11 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "blue-badge-remover@local.extension",
-      "strict_min_version": "128.0"
+      "id": "blue-badge-remover@hmkz.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   }
 }
