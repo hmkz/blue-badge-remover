@@ -1,0 +1,33 @@
+/*
+ * Blue Badge Remover - Zero-gap virtual-scroll-safe hiding rules.
+ *
+ * IMPORTANT:
+ * X's timeline uses a virtualized list of `div[data-testid="cellInnerDiv"]` nodes
+ * measured by ResizeObserver and observed by IntersectionObserver for pagination.
+ * Keeping `cellInnerDiv` itself as `display: block` at exact 0px height while hiding
+ * its children (`> * { display: none !important }`) guarantees:
+ *   1. Zero gap / zero border line (0px height in virtualizer translateY math)
+ *   2. IntersectionObserver still triggers infinite scroll when many consecutive replies are hidden
+ *   3. React DOM nodes remain mounted in place (no removeChild crashes)
+ */
+
+[data-bbr-hidden="true"] {
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+[data-bbr-hidden="true"] > * {
+  display: none !important;
+}
+
+[data-bbr-quote-hidden="true"],
+[data-bbr-item-hidden="true"] {
+  display: none !important;
+}

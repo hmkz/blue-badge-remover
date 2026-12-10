@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使い方マニュアル — Blue Badge Remover for X</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #16181c;
+      --elevated: #1e2126;
+      --border: #2f3336;
+      --text: #e7e9ea;
+      --muted: #8b98a5;
+      --blue: #1d9bf0;
+      --gold: #e2b719;
+      --grey: #829aab;
+      --bmc: #ffdd00;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      padding: 36px 18px 72px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 24px;
+    }
+
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hero-brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+    }
+
+    .hero h1 {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 2px;
+    }
+
+    .bmc-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bmc);
+      color: #0f1419;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: filter 0.15s, transform 0.1s;
+    }
+
+    .bmc-cta:hover {
+      filter: brightness(1.06);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: #fff;
+    }
+
+    .card h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin: 14px 0 6px;
+      color: var(--blue);
+    }
+
+    .card p, .card li {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .card ul, .card ol {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      background: var(--elevated);
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .dot.blue { background: var(--blue); }
+    .dot.gold { background: linear-gradient(135deg, #f9e87f, #cd8105); }
+    .dot.grey { background: var(--grey); }
+
+    code {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+    }
+
+    .support-box {
+      background: linear-gradient(145deg, rgba(255, 221, 0, 0.1), rgba(29, 155, 240, 0.08));
+      border: 1px solid rgba(255, 221, 0, 0.35);
+      border-radius: 14px;
+      padding: 24px 26px;
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    .support-box h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .support-box p {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-brand">
+        <img src="../icons/icon128.png" alt="Blue Badge Remover">
+        <div>
+          <h1>Blue Badge Remover for X</h1>
+          <p>使い方マニュアル・設定ガイド</p>
+        </div>
+      </div>
+      <a href="https://buymeacoffee.com/hmkz" target="_blank" rel="noopener noreferrer" class="bmc-cta">
+        ☕ Buy Me a Coffee で支援する
+      </a>
+    </header>
+
+    <section class="card">
+      <h2>1. この拡張機能の仕組みと安全性</h2>
+      <ul>
+        <li><strong>アカウント凍結リスクはゼロ：</strong>自動ブロックや自動ミュートAPIを送信せず、手元のブラウザ表示のみを制御します。レート制限や凍結の心配はありません。</li>
+        <li><strong>隙間ゼロ＆無限スクロール維持：</strong>投稿要素を高さ <code>0px</code> に折りたたむ設計のため、リプライ欄に青バッジ（インプレゾンビ）が何十件連続していてもスクロール読み込みが止まりません。</li>
+        <li><strong>外部通信なし：</strong>設定やホワイトリストはすべてブラウザ内（ローカル）にのみ保存され、外部へ一切送信されません。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. バッジ種別とフィルタ設定</h2>
+      <p class="muted">ツールバーのアイコンから設定を変更すると、ページをリロードせずに即座に反映されます。</p>
+      <table>
+        <thead>
+          <tr>
+            <th>項目</th>
+            <th>初期値</th>
+            <th>動作内容</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="dot blue"></span><strong>青バッジ（X Premium）</strong></td>
+            <td><strong>非表示</strong></td>
+            <td>個人課金の青バッジ投稿・返信・おすすめをすべて完全に消去します。</td>
+          </tr>
+          <tr>
+            <td><span class="dot gold"></span><strong>金バッジ（公式企業）</strong></td>
+            <td><strong>表示</strong></td>
+            <td>企業の公式組織アカウント。スイッチで非表示に切り替えることも可能です。</td>
+          </tr>
+          <tr>
+            <td><span class="dot grey"></span><strong>グレーバッジ（公的機関）</strong></td>
+            <td><strong>表示</strong></td>
+            <td>政府・自治体・国際機関アカウント。必要に応じて切り替え可能です。</td>
+          </tr>
+          <tr>
+            <td><strong>フォロー中を例外許可</strong></td>
+            <td><strong>OFF</strong></td>
+            <td>OFFならフォロー中の青バッジも非表示。ONにするとフォロー中のみ表示します。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>引用ポストの扱い（3モード）</h3>
+      <ul>
+        <li><strong>ポストごと完全に消す（推奨・初期値）：</strong>一般ユーザーが青バッジを引用した投稿も丸ごと消去し、炎上・煽り投稿の引用拡散も遮断します。</li>
+        <li><strong>引用元の枠だけ消す：</strong>一般ユーザーの本文は残し、内側の青バッジ引用カードのみ消去します。</li>
+        <li><strong>引用元は消さない：</strong>投稿者が一般ユーザーなら引用元が青バッジでもそのまま表示します。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. ホワイトリスト（特定のユーザーだけ許可する4つの方法）</h2>
+      <p>ホワイトリストに登録したアカウントは、青バッジ・金バッジ問わず常に表示されます。</p>
+      <ol>
+        <li><strong>表示中ページからワンクリック：</strong>Xでそのユーザーのプロフィールや投稿ページを開き、ポップアップ上部の <code>+ ホワイトリスト許可</code> を押します。</li>
+        <li><strong>「非表示履歴」タブから救出：</strong>ポップアップの「非表示履歴」タブには現在のページで消したアカウント一覧が表示されます。横の <code>+ 許可</code> を押すとその場で再表示されます。</li>
+        <li><strong>右クリックメニューから切り替え：</strong>X上のユーザーリンクを右クリックし、「このXユーザーをホワイトリストに追加 / 解除」を選択します。</li>
+        <li><strong>手入力・一括登録：</strong>「ホワイトリスト」タブに <code>@username</code> やプロフィールURLを入力して追加します（スペース・カンマ区切りで複数一括追加可）。JSONエクスポート／インポートによるバックアップにも対応しています。</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>4. よくある質問（FAQ）</h2>
+      <h3>Q. 青バッジの人のプロフィールを直接開いたら投稿が何も表示されません</h3>
+      <p>青バッジが非表示設定になっているため正常な挙動です。その人の投稿を見たい場合は、ポップアップ上部の <code>+ ホワイトリスト許可</code> を押すか、右上のマスタースイッチを一時的にOFFにすると即座に表示されます。</p>
+
+      <h3>Q. インストール直後に開いていたXのタブで動作しません</h3>
+      <p>拡張機能を読み込んだ直後のみ、すでに開いていた <code>x.com</code> のタブを一度リロード（<code>F5</code> / <code>Ctrl+R</code>）してください。</p>
+    </section>
+
+    <section class="support-box">
+      <h2>☕ 開発のご支援のお願い</h2>
+      <p>
+        Blue Badge Remover for X は完全無料・広告なしで公開しています。<br>
+        もしこの拡張機能でタイムラインのストレスが減り快適になりましたら、Xの仕様変更への継続対応・改善の励みとして、コーヒー1杯分のご支援をいただけますと幸いです！
+      </p>
+      <a href="https://buymeacoffee.com/hmkz" target="_blank" rel="noopener noreferrer" class="bmc-cta">
+        ☕ Buy Me a Coffee で開発者を応援する
+      </a>
+    </section>
+  </div>
+</body>
+</html>
